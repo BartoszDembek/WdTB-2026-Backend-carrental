@@ -26,4 +26,12 @@ public class ServiceRecord {
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "car_id")
     private Car car;
+
+    public Car getCar() {
+        return car;
+    }
+
+    public LocalDate getServiceDate() {
+        return serviceDate;
+    }
 }
