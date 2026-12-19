@@ -65,6 +65,14 @@ public class Rental {
         this.status = status;
     }
 
+    public Rental(String reservationNumber, LocalDate startDate, LocalDate endDate,
+                  String pickupCity, BigDecimal totalPrice, RentalStatus status,
+                  Customer customer, Car car) {
+        this(reservationNumber, startDate, endDate, pickupCity, totalPrice, status);
+        this.customer = customer;
+        this.car = car;
+    }
+
     public Long getId() {
         return id;
     }
@@ -91,5 +99,17 @@ public class Rental {
 
     public RentalStatus getStatus() {
         return status;
+    }
+
+    public Customer getCustomer() {
+        return customer;
+    }
+
+    public Car getCar() {
+        return car;
+    }
+
+    public UserAccount getHandledBy() {
+        return handledBy;
     }
 }
