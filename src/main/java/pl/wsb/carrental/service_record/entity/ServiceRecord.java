@@ -27,11 +27,33 @@ public class ServiceRecord {
     @JoinColumn(name = "car_id")
     private Car car;
 
-    public Car getCar() {
-        return car;
+    protected ServiceRecord() {
+    }
+
+    public ServiceRecord(LocalDate serviceDate, String description, BigDecimal cost, Car car) {
+        this.serviceDate = serviceDate;
+        this.description = description;
+        this.cost = cost;
+        this.car = car;
+    }
+
+    public Long getId() {
+        return id;
     }
 
     public LocalDate getServiceDate() {
         return serviceDate;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public BigDecimal getCost() {
+        return cost;
+    }
+
+    public Car getCar() {
+        return car;
     }
 }
