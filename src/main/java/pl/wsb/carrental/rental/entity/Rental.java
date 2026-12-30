@@ -5,6 +5,7 @@ import jakarta.persistence.FetchType;
 import pl.wsb.carrental.account.domain.UserAccount;
 import pl.wsb.carrental.car.entity.Car;
 import pl.wsb.carrental.customer.entity.Customer;
+import pl.wsb.carrental.rental.application.RentalDTO;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
